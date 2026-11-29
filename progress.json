@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:20:13.695Z",
+  "generated_at": "2026-11-29T20:26:41.552Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -403,6 +403,19 @@
       "last_pushed_at": "2026-11-29T20:20:12.952Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:56": {
+      "kind": "problem",
+      "id": "56",
+      "title": "KL Divergence Between Two Normal Distributions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/56",
+      "path": "problems/0056-kl-divergence-between-two-normal-distributions",
+      "first_solved_at": "2026-11-29T20:26:40.960Z",
+      "last_pushed_at": "2026-11-29T20:26:40.960Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
