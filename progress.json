@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:30:05.597Z",
+  "generated_at": "2026-12-31T17:32:38.018Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -637,6 +637,19 @@
       "last_pushed_at": "2026-12-31T17:30:04.098Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:86": {
+      "kind": "problem",
+      "id": "86",
+      "title": "Detect Overfitting or Underfitting",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/86",
+      "path": "problems/0086-detect-overfitting-or-underfitting",
+      "first_solved_at": "2026-12-31T17:32:36.670Z",
+      "last_pushed_at": "2026-12-31T17:32:36.670Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
